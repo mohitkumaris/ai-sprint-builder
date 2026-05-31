@@ -1,0 +1,52 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #131313;
+  --surface: #201f1f;
+  --surface-low: #0e0e0e;
+  --primary: #a3c9ff;
+  --primary-strong: #0078d4;
+  --live: #61dbb4;
+  --outline: #404752;
+  --text-main: #d7dce6;
+  --text-muted: #aeb7c6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  color: var(--text-main);
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(163, 201, 255, 0.14) 1px, transparent 0),
+    linear-gradient(180deg, rgba(14, 14, 14, 0.98) 0%, rgba(19, 19, 19, 1) 100%);
+  background-size: 28px 28px, auto;
+}
+
+.ui-mono {
+  font-family: "JetBrains Mono", monospace;
+}
+
+@layer components {
+  .forge-chip {
+    @apply ui-mono rounded-lg border border-[#404752] bg-[#0e0e0e] px-4 py-2 text-xs uppercase tracking-[0.12em] text-[#c0c7d3] transition hover:border-[#a3c9ff] hover:text-[#eaf2ff];
+  }
+}
+
+::selection {
+  background: #1f3f67;
+  color: #f4f8ff;
+}
